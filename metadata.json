@@ -1,0 +1,7 @@
+{
+  "name": "Pardna Premium",
+  "description": "A sophisticated community savings (Pardner) and credit-building platform with AI-powered financial insights.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
